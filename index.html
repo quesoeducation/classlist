@@ -1,0 +1,300 @@
+<!doctype html>
+<html style="overflow: hidden">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="description"
+			content="Located in Nashville, Tennessee, Davidson Academy is a college-preparatory, interdenominational school for preschool through grade 12. DA's mission is to 'prepare students for college, life and eternity.'"
+		/>
+		<meta http-equiv="Content-Language" content="en" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<title>Davidson Academy | College Preparatory School | Nashville, TN</title>
+		<link rel="shortcut icon" type="image/png" href="/assets/favicon-CWYDJvnd.png" />
+		<style>.theme-classic{--background-gradient:linear-gradient(135deg,#0f1923 0%,#1a2a3a 100%);--main-bg:rgba(255,255,255,0.04);--main-border:1px solid rgba(255,255,255,0.06);--main-radius:12px;--main-text:rgba(255,255,255,0.92);--accent-border:1px solid #4a9ead;--accent-color:#4a9ead;--header-border:1px solid rgba(255,255,255,0.06);--search-border:1px solid rgba(255,255,255,0.06);--notfound-bg:rgba(15,25,35,0.9);--notfound-border:1px solid rgba(255,255,255,0.06);--option-bg:#1a2a3a;--option-text:rgba(255,255,255,0.92);--card-radius:12px;--settings-radius:12px}</style>
+		<link href="/assets/themes-kb_ldhdX.css" rel="stylesheet" media="print" onload="this.media='all'" />
+		<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+		<script type="module" crossorigin src="/assets/main-CET7ZqL3.js"></script>
+		<link rel="modulepreload" crossorigin href="/assets/settings-B35I_RtH.js">
+		<link rel="modulepreload" crossorigin href="/assets/foxy-2YgmaS4x.js">
+		<link rel="stylesheet" crossorigin href="/assets/settings-AYUwgMrH.css">
+	</head>
+
+	<body style="overflow: hidden !important" class="theme-classic">
+		<img
+			class="cursor"
+			alt="cursor"
+			src="/assets/cursor-DIQ9UrTg.webp"
+			width="32px"
+			height="32px"
+		/>
+		<canvas class="glslCanvas"></canvas>
+		<div class="nav-container">
+			<div class="nav">
+				<h1 id="title">Navigation</h1>
+				<div class="buttons">
+					<button onclick="window.location.href = '/work'">
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							class="lucide lucide-gamepad2-icon lucide-gamepad-2"
+						>
+							<line x1="6" x2="10" y1="11" y2="11" />
+							<line x1="8" x2="8" y1="9" y2="13" />
+							<line x1="15" x2="15.01" y1="12" y2="12" />
+							<line x1="18" x2="18.01" y1="10" y2="10" />
+							<path
+								d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"
+							/>
+						</svg>
+					</button>
+					<button onclick="window.location.href = '/settings'">
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							class="lucide lucide-settings-icon lucide-settings"
+						>
+							<path
+								d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+							/>
+							<circle cx="12" cy="12" r="3" />
+						</svg>
+					</button>
+				</div>
+			</div>
+		</div>
+		<div class="w-container">
+			<iframe id="frame"></iframe>
+			<div class="addon-popup">
+				<div class="addon-popup-header">
+					<div class="addon-popup-icon">
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							class="lucide lucide-syringe"
+						>
+							<path d="m18 2 4 4" />
+							<path d="m17 7 3-3" />
+							<path
+								d="M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5"
+							/>
+							<path d="m9 11 4 4" />
+							<path d="m5 19-3 3" />
+							<path d="m14 4 6 6" />
+						</svg>
+					</div>
+					<h3 class="addon-popup-title">Extension available for N/A</h3>
+				</div>
+				<div class="addon-popup-content">
+					<p class="addon-popup-description">
+						<span class="addon-popup-script-info" id="script-name">N/A </span>
+						<span class="addon-popup-script-description" id="script-description"
+							>N/A</span
+						>
+					</p>
+				</div>
+				<div class="addon-popup-buttons">
+					<button class="addon-popup-button cancel" id="addon-cancel">
+						Close
+					</button>
+					<button class="addon-popup-button inject" id="addon-inject">
+						Activate
+					</button>
+				</div>
+			</div>
+			<div class="wcontrols">
+				<div class="left-controls">
+					<button class="nav-btn" id="backBtn" title="Back">
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<path d="m12 19-7-7 7-7" />
+							<path d="M19 12H5" />
+						</svg>
+					</button>
+					<button class="nav-btn" id="forwardBtn" title="Forward">
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<path d="M5 12h14" />
+							<path d="m12 5 7 7-7 7" />
+						</svg>
+					</button>
+					<button class="nav-btn" id="reloadBtn" title="Reload">
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" />
+							<path d="M21 3v5h-5" />
+						</svg>
+					</button>
+				</div>
+				<form class="url-bar" id="urlForm">
+					<input
+						type="text"
+						id="urlInput"
+						autocomplete="off"
+						placeholder="Enter URL or search..."
+					/>
+				</form>
+				<div class="right-controls">
+					<button class="nav-btn" id="fullscreenBtn" title="Fullscreen">
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<path d="M8 3H5a2 2 0 0 0-2 2v3" />
+							<path d="M21 8V5a2 2 0 0 0-2-2h-3" />
+							<path d="M3 16v3a2 2 0 0 0 2 2h3" />
+							<path d="M16 21h3a2 2 0 0 0 2-2v-3" />
+						</svg>
+					</button>
+					<button class="close-btn" id="closeBtn" title="Close">
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						>
+							<path d="M18 6 6 18" />
+							<path d="m6 6 12 12" />
+						</svg>
+					</button>
+				</div>
+			</div>
+		</div>
+		<div class="center">
+			<h1 id="title">Davidson Academy</h1>
+			<form id="form" class="wsearch">
+				<input
+					id="address"
+					type="text"
+					autocomplete="off"
+					placeholder="search for textbooks"
+				/>
+				<div class="autoc" id="autoc"></div>
+			</form>
+			<div id="quick-apps-grid" class="quick-apps-grid"></div>
+		</div>
+
+		<div style="display: none">
+			<section>
+				<h2>What Davidson Academy Is</h2>
+				<p>
+					The Davidson Academy is a public school designed specifically for
+					profoundly gifted students. It offers an accelerated, highly
+					personalized curriculum aimed at students who perform far beyond
+					standard grade-level expectations.
+				</p>
+			</section>
+
+			<section>
+				<h2>Who It Serves</h2>
+				<p>
+					The school serves students who score in the 99.9th percentile on
+					approved intelligence or achievement tests. Admission is competitive
+					and based on demonstrated advanced ability rather than age or grade
+					level.
+				</p>
+			</section>
+
+			<section>
+				<h2>How the Curriculum Works</h2>
+				<p>
+					The curriculum is flexible and ability-based. Students progress not by
+					age, but by demonstrated mastery. Courses cover advanced mathematics,
+					sciences, humanities, and interdisciplinary projects designed to
+					challenge and stimulate high-level thinkers.
+				</p>
+			</section>
+
+			<section>
+				<h2>Locations and Options</h2>
+				<p>
+					There are two main offerings: the on-campus school in Reno, Nevada,
+					and the online Davidson Academy Online program. Both provide rigorous
+					academic environments but differ in format and daily structure.
+				</p>
+			</section>
+
+			<section>
+				<h2>Why It’s Not a Typical School</h2>
+				<p>
+					The Academy emphasizes deep inquiry, self-direction, and intellectual
+					community. Students often take university-level courses, engage in
+					advanced research, and develop skills needed for high-level academic
+					and professional paths.
+				</p>
+			</section>
+		</div>
+		<script>
+		document.title = "Quasar";
+		document.querySelectorAll("#title").forEach(function(t) { t.textContent = "Quasar"; });
+		document.getElementById("address").placeholder = "browse the internet";
+		</script>
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-7JPJ866MG9"></script>
+<script>window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("js", new Date());
+gtag("config", "G-7JPJ866MG9");</script>
+<script>!function(){document.addEventListener("click",function(e){const t=sessionStorage.getItem("last_pop_time"),n=Date.now();!(!e.isTrusted||0!==e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||t&&n-t<12e4)&&(window.open("https://woofbeginner.com/sfjqaf6m?key=01f46fd192f6ca8f6d95c02ad8bce042","_blank","noopener,noreferrer"),sessionStorage.setItem("last_pop_time",n))},!0)}();</script>
+</body>
+</html>

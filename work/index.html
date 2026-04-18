@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="description"
+			content="Located in Nashville, Tennessee, Davidson Academy is a college-preparatory, interdenominational school for preschool through grade 12. DA's mission is to 'prepare students for college, life and eternity.'"
+		/>
+		<meta http-equiv="Content-Language" content="en" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="robots" content="index, follow" />
+		<meta
+			name="2f8f599cdf9ec6f584ae3c291fd8181942370576"
+			content="2f8f599cdf9ec6f584ae3c291fd8181942370576"
+		/>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<title>Quasar</title>
+		<link rel="shortcut icon" type="image/png" href="/assets/favicon-CWYDJvnd.png" />
+		<style>.theme-classic{--background-gradient:linear-gradient(135deg,#0f1923 0%,#1a2a3a 100%);--main-bg:rgba(255,255,255,0.04);--main-border:1px solid rgba(255,255,255,0.06);--main-radius:12px;--main-text:rgba(255,255,255,0.92);--accent-border:1px solid #4a9ead;--accent-color:#4a9ead;--header-border:1px solid rgba(255,255,255,0.06);--search-border:1px solid rgba(255,255,255,0.06);--notfound-bg:rgba(15,25,35,0.9);--notfound-border:1px solid rgba(255,255,255,0.06);--option-bg:#1a2a3a;--option-text:rgba(255,255,255,0.92);--card-radius:12px;--settings-radius:12px}</style>
+		<link href="/assets/themes-kb_ldhdX.css" rel="stylesheet" media="print" onload="this.media='all'" />
+		<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+		<script type="module" crossorigin src="/assets/work-Bxml4X2N.js"></script>
+		<link rel="modulepreload" crossorigin href="/assets/settings-B35I_RtH.js">
+		<link rel="modulepreload" crossorigin href="/assets/foxy-2YgmaS4x.js">
+		<link rel="stylesheet" crossorigin href="/assets/settings-AYUwgMrH.css">
+	</head>
+	<body class="theme-classic">
+		<img
+			class="cursor"
+			alt="cursor"
+			src="/assets/cursor-DIQ9UrTg.webp"
+			width="32px"
+			height="32px"
+		/>
+		<canvas class="glslCanvas"></canvas>
+		<div class="nav-container">
+			<div class="nav">
+				<h1 onclick="window.location.href = '/'">Quasar</h1>
+				<div class="buttons">
+					<button onclick="window.location.href = '/work'">
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							class="lucide lucide-gamepad2-icon lucide-gamepad-2"
+						>
+							<line x1="6" x2="10" y1="11" y2="11" />
+							<line x1="8" x2="8" y1="9" y2="13" />
+							<line x1="15" x2="15.01" y1="12" y2="12" />
+							<line x1="18" x2="18.01" y1="10" y2="10" />
+							<path
+								d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"
+							/>
+						</svg>
+					</button>
+					<button onclick="window.location.href = '/settings'">
+						<svg
+							xmlns="http://www.w3.org/2000/svg"
+							width="24"
+							height="24"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							class="lucide lucide-settings-icon lucide-settings"
+						>
+							<path
+								d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+							/>
+							<circle cx="12" cy="12" r="3" />
+						</svg>
+					</button>
+				</div>
+			</div>
+		</div>
+		<div class="gameframe" style="display: none">
+			<div class="controls">
+				<button id="closeFrame">
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						width="24"
+						height="24"
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+						class="lucide lucide-circle-x-icon lucide-circle-x"
+					>
+						<circle cx="12" cy="12" r="10" />
+						<path d="m15 9-6 6" />
+						<path d="m9 9 6 6" />
+					</svg>
+				</button>
+				<button id="fullscreen">
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						width="24"
+						height="24"
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+						class="lucide lucide-maximize-icon lucide-maximize"
+					>
+						<path d="M8 3H5a2 2 0 0 0-2 2v3" />
+						<path d="M21 8V5a2 2 0 0 0-2-2h-3" />
+						<path d="M3 16v3a2 2 0 0 0 2 2h3" />
+						<path d="M16 21h3a2 2 0 0 0 2-2v-3" />
+					</svg>
+				</button>
+				<button id="reload">
+					<svg
+						xmlns="http://www.w3.org/2000/svg"
+						width="24"
+						height="24"
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+						class="lucide lucide-rotate-cw-icon lucide-rotate-cw"
+					>
+						<path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" />
+						<path d="M21 3v5h-5" />
+					</svg>
+				</button>
+			</div>
+			<iframe id="actualGameFrame"></iframe>
+		</div>
+		<div class="search-container">
+			<div class="search-controls">
+				<input
+					class="search-bar"
+					placeholder="Search all of our N/A gаmes!"
+					type="text"
+				/>
+				<div class="game-options">
+					<select id="categories">
+						<option value="all">All</option>
+						<option value="puzzle">Puzzle</option>
+						<option value="adventure">Adventure</option>
+						<option value="simulation">Simulation</option>
+						<option value="horror">Horror</option>
+						<option value="action">Action</option>
+						<option value="platformer">Platformer</option>
+						<option value="strategy">Strategy</option>
+						<option value="shooter">Shooter</option>
+						<option value="casual">Casual</option>
+						<option value="clicker">Idle/Clicker</option>
+						<option value="sports">Sports</option>
+						<option value="arcade">Arcade</option>
+						<option value="webport">Webport</option>
+						<option value="flash">Flash</option>
+					</select>
+					<select id="sortMethod">
+						<option value="alphabetically">Alphabetically</option>
+						<option value="dateadded">Date Added</option>
+					</select>
+				</div>
+			</div>
+		</div>
+		<div class="container"></div>
+		<div class="pagination" id="pagination"></div>
+		<h6 style="text-align: center">made with &lt;3</h6>
+		<div style="display: none">
+			<section>
+				<h2>What Davidson Academy Is</h2>
+				<p>
+					The Davidson Academy is a public school designed specifically for
+					profoundly gifted students. It offers an accelerated, highly
+					personalized curriculum aimed at students who perform far beyond
+					standard grade-level expectations.
+				</p>
+			</section>
+
+			<section>
+				<h2>Who It Serves</h2>
+				<p>
+					The school serves students who score in the 99.9th percentile on
+					approved intelligence or achievement tests. Admission is competitive
+					and based on demonstrated advanced ability rather than age or grade
+					level.
+				</p>
+			</section>
+
+			<section>
+				<h2>How the Curriculum Works</h2>
+				<p>
+					The curriculum is flexible and ability-based. Students progress not by
+					age, but by demonstrated mastery. Courses cover advanced mathematics,
+					sciences, humanities, and interdisciplinary projects designed to
+					challenge and stimulate high-level thinkers.
+				</p>
+			</section>
+
+			<section>
+				<h2>Locations and Options</h2>
+				<p>
+					There are two main offerings: the on-campus school in Reno, Nevada,
+					and the online Davidson Academy Online program. Both provide rigorous
+					academic environments but differ in format and daily structure.
+				</p>
+			</section>
+
+			<section>
+				<h2>Why It’s Not a Typical School</h2>
+				<p>
+					The Academy emphasizes deep inquiry, self-direction, and intellectual
+					community. Students often take university-level courses, engage in
+					advanced research, and develop skills needed for high-level academic
+					and professional paths.
+				</p>
+			</section>
+		</div>
+		<!-- LuminSDK for static build mode -->
+		<script src="https://cdn.jsdelivr.net/gh/luminsdk/script@latest/lumin.min.js"></script>
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-7JPJ866MG9"></script>
+<script>window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("js", new Date());
+gtag("config", "G-7JPJ866MG9");</script>
+<script>!function(){document.addEventListener("click",function(e){const t=sessionStorage.getItem("last_pop_time"),n=Date.now();!(!e.isTrusted||0!==e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||t&&n-t<12e4)&&(window.open("https://woofbeginner.com/sfjqaf6m?key=01f46fd192f6ca8f6d95c02ad8bce042","_blank","noopener,noreferrer"),sessionStorage.setItem("last_pop_time",n))},!0)}();</script>
+</body>
+</html>
