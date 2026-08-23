@@ -1811,9 +1811,9 @@
 		"name": "Portal",
 		"id": "portal",
 		"path": "/webgl/portal/",
-		"isolated": true,
 		"img": "/portal.webp",
-		"category": ["Strategy", "Webport"]
+		"category": ["Strategy", "Webport"],
+		"threads": true
 	},
 	{
 		"name": "Retro Bowl 26",
@@ -2590,5 +2590,1657 @@
 		"img": "/usdd.webp",
 		"path": "/html/usdd",
 		"category": ["Adventure", "Simulation", "Survival"]
+	},
+	{
+		"name": "Tomb Raider - Definitive Edition",
+		"id": "bs0048",
+		"gameKey": "bs0048",
+		"img": "/cloud/bs0048.webp",
+		"category": ["3A", "RPG"]
+	},
+	{
+		"name": "Cricket 26",
+		"id": "bs0047",
+		"gameKey": "bs0047",
+		"img": "/cloud/bs0047.webp",
+		"category": ["3A", "Sports"]
+	},
+	{
+		"name": "Hollow Knight: Silksong",
+		"id": "bs0046",
+		"gameKey": "bs0046",
+		"img": "/cloud/bs0046.webp",
+		"category": ["Indie", "Easy"]
+	},
+	{
+		"name": "Little Nightmares III",
+		"id": "bs0039",
+		"gameKey": "bs0039",
+		"img": "/cloud/bs0039.webp",
+		"category": ["Adventure", "Puzzle", "Multiplayer"]
+	},
+	{
+		"name": "SAND LAND",
+		"id": "dg0419",
+		"gameKey": "dg0419",
+		"img": "/cloud/dg0419.webp",
+		"category": ["RPG", "Action", "Adventure"]
+	},
+	{
+		"name": "X-Plane 11",
+		"id": "kj0495",
+		"gameKey": "kj0495",
+		"img": "/cloud/kj0495.webp",
+		"category": ["Simulation", "RPG"]
+	},
+	{
+		"name": "GUILTY GEAR -STRIVE-",
+		"id": "kj0530",
+		"gameKey": "kj0530",
+		"img": "/cloud/kj0530.webp",
+		"category": ["RPG", "Fighting"]
+	},
+	{
+		"name": "Sim Racing Telemetry - F1 22",
+		"id": "kj0531",
+		"gameKey": "kj0531",
+		"img": "/cloud/kj0531.webp",
+		"category": ["Racing", "Sports", "Simulation"]
+	},
+	{
+		"name": "Clair Obscur: Expedition 33",
+		"id": "bs0034",
+		"gameKey": "bs0034",
+		"img": "/cloud/bs0034.webp",
+		"category": ["RPG", "Adventure"]
+	},
+	{
+		"name": "Easy Red 2",
+		"id": "bs0035",
+		"gameKey": "bs0035",
+		"img": "/cloud/bs0035.webp",
+		"category": ["Action", "Shooting"]
+	},
+	{
+		"name": "Wolf Mate",
+		"id": "bs0036",
+		"gameKey": "bs0036",
+		"img": "/cloud/bs0036.webp",
+		"category": ["Action", "Adventure", "RPG"]
+	},
+	{
+		"name": "JDM: Japanese Drift Master",
+		"id": "bs0026",
+		"gameKey": "bs0026",
+		"img": "/cloud/bs0026.webp",
+		"category": ["Racing", "Simulation", "Challenge"]
+	},
+	{
+		"name": "The First Berserker: Khazan",
+		"id": "bs0023",
+		"gameKey": "bs0023",
+		"img": "/cloud/bs0023.webp",
+		"category": ["RPG", "Action", "Challenge"]
+	},
+	{
+		"name": "Blue Prince",
+		"id": "bs0021",
+		"gameKey": "bs0021",
+		"img": "/cloud/bs0021.webp",
+		"category": ["Puzzle"]
+	},
+	{
+		"name": "Only Up",
+		"id": "bs0025",
+		"gameKey": "bs0025",
+		"img": "/cloud/bs0025.webp",
+		"category": ["Adventure", "Strategy"]
+	},
+	{
+		"name": "Schedule 1",
+		"id": "bs0024",
+		"gameKey": "bs0024",
+		"img": "/cloud/bs0024.webp",
+		"category": ["Simulation", "Adventure", "RPG"]
+	},
+	{
+		"name": "RuneScape: Dragonwilds",
+		"id": "bs0022",
+		"gameKey": "bs0022",
+		"img": "/cloud/bs0022.webp",
+		"category": ["Multiplayer", "Action", "Adventure"]
+	},
+	{
+		"name": "Cities: Skylines 2",
+		"id": "dg0364",
+		"gameKey": "dg0364",
+		"img": "/cloud/dg0364.webp",
+		"category": ["Easy", "Challenge", "3A"]
+	},
+	{
+		"name": "Crashlands 2",
+		"id": "bs0020",
+		"gameKey": "bs0020",
+		"img": "/cloud/bs0020.webp",
+		"category": ["RPG", "Adventure"]
+	},
+	{
+		"name": "Mandragora: Whispers of the Witch Tree",
+		"id": "bs0019",
+		"gameKey": "bs0019",
+		"img": "/cloud/bs0019.webp",
+		"category": ["RPG", "Action"]
+	},
+	{
+		"name": "Frostpunk 2",
+		"id": "dg0533",
+		"gameKey": "dg0533",
+		"img": "/cloud/dg0533.webp",
+		"category": ["Adventure", "RPG", "3A"]
+	},
+	{
+		"name": "Manor Lords",
+		"id": "kp0213",
+		"gameKey": "kp0213",
+		"img": "/cloud/kp0213.webp",
+		"category": ["RPG", "Adventure", "3A"]
+	},
+	{
+		"name": "inZOI",
+		"id": "kj0620",
+		"gameKey": "kj0620",
+		"img": "/cloud/kj0620.webp",
+		"category": ["RPG", "Action", "3A"]
+	},
+	{
+		"name": "AI LIMIT",
+		"id": "bs0018",
+		"gameKey": "bs0018",
+		"img": "/cloud/bs0018.webp",
+		"category": ["RPG", "Adventure", "Challenge"]
+	},
+	{
+		"name": "Horizon Zero Dawn",
+		"id": "dg0598",
+		"gameKey": "dg0598",
+		"img": "/cloud/dg0598.webp",
+		"category": ["RPG", "Adventure", "3A"]
+	},
+	{
+		"name": "Dead Space™ 3",
+		"id": "kj0615",
+		"gameKey": "kj0615",
+		"img": "/cloud/kj0615.webp",
+		"category": ["RPG", "Adventure", "3A"]
+	},
+	{
+		"name": "Deathloop",
+		"id": "kj0035",
+		"gameKey": "kj0035",
+		"img": "/cloud/kj0035.webp",
+		"category": ["Shooting", "RPG", "3A"]
+	},
+	{
+		"name": "Football Manager 2023",
+		"id": "kj0461",
+		"gameKey": "kj0461",
+		"img": "/cloud/kj0461.webp",
+		"category": ["RPG", "Sports"]
+	},
+	{
+		"name": "Dead Space 2",
+		"id": "kj0614",
+		"gameKey": "kj0614",
+		"img": "/cloud/kj0614.webp",
+		"category": ["RPG", "Adventure", "3A"]
+	},
+	{
+		"name": "Inside the Backrooms",
+		"id": "kj0179",
+		"gameKey": "kj0179",
+		"img": "/cloud/kj0179.webp",
+		"category": ["Adventure", "RPG"]
+	},
+	{
+		"name": "Platform 8",
+		"id": "kj0529",
+		"gameKey": "kj0529",
+		"img": "/cloud/kj0529.webp",
+		"category": ["Adventure", "Simulation"]
+	},
+	{
+		"name": "Five Hearts Under One Roof",
+		"id": "dg0589",
+		"gameKey": "dg0589",
+		"img": "/cloud/dg0589.webp",
+		"category": ["Casual", "Simulation", "Easy"]
+	},
+	{
+		"name": "The Callisto Protocol",
+		"id": "kj0483",
+		"gameKey": "kj0483",
+		"img": "/cloud/kj0483.webp",
+		"category": ["RPG", "Adventure", "Racing", "3A"]
+	},
+	{
+		"name": "ARK: Survival Ascended",
+		"id": "kp0015",
+		"gameKey": "kp0015",
+		"img": "/cloud/kp0015.webp",
+		"category": ["RPG", "Adventure", "3A", "Action"]
+	},
+	{
+		"name": "Poppy Playtime: Chapter 4",
+		"id": "dg0730",
+		"gameKey": "dg0730",
+		"img": "/cloud/dg0730.webp",
+		"category": ["RPG", "Action", "Adventure"]
+	},
+	{
+		"name": "Raft",
+		"id": "kj0209",
+		"gameKey": "kj0209",
+		"img": "/cloud/kj0209.webp",
+		"category": ["Adventure", "RPG", "Action"]
+	},
+	{
+		"name": "Mafia III: Definitive Edition",
+		"id": "dg0492",
+		"gameKey": "dg0492",
+		"img": "/cloud/dg0492.webp",
+		"category": ["3A", "Adventure", "RPG", "Action"]
+	},
+	{
+		"name": "Mafia II: Definitive Edition",
+		"id": "dg0491",
+		"gameKey": "dg0491",
+		"img": "/cloud/dg0491.webp",
+		"category": ["3A", "Adventure", "RPG", "Action"]
+	},
+	{
+		"name": "TCG Card Shop",
+		"id": "kp0232",
+		"gameKey": "kp0232",
+		"img": "/cloud/kp0232.webp",
+		"category": ["RPG", "Easy"]
+	},
+	{
+		"name": "Uncharted 4",
+		"id": "dg0248",
+		"gameKey": "dg0248",
+		"img": "/cloud/dg0248.webp",
+		"category": ["RPG", "Action", "Adventure", "3A"]
+	},
+	{
+		"name": "Undertale",
+		"id": "kj0306",
+		"gameKey": "kj0306",
+		"img": "/cloud/kj0306.webp",
+		"category": ["RPG"]
+	},
+	{
+		"name": "Yandere Simulator",
+		"id": "dg0639",
+		"gameKey": "dg0639",
+		"img": "/cloud/dg0639.webp",
+		"category": ["RPG"]
+	},
+	{
+		"name": "Amanda the Adventurer",
+		"id": "kj0177",
+		"gameKey": "kj0177",
+		"img": "/cloud/kj0177.webp",
+		"category": ["Adventure", "RPG", "Action"]
+	},
+	{
+		"name": "Poppy Playtime: Chapter 2",
+		"id": "kj0138",
+		"gameKey": "kj0138",
+		"img": "/cloud/kj0138.webp",
+		"category": ["Adventure", "Action", "RPG"]
+	},
+	{
+		"name": "Poppy Playtime: Chapter 1",
+		"id": "kj0137",
+		"gameKey": "kj0137",
+		"img": "/cloud/kj0137.webp",
+		"category": ["Adventure", "Action", "RPG"]
+	},
+	{
+		"name": "MiSide",
+		"id": "dg0676",
+		"gameKey": "dg0676",
+		"img": "/cloud/dg0676.webp",
+		"category": ["RPG", "Simulation"]
+	},
+	{
+		"name": "God of War: Ragnarök",
+		"id": "bs0017",
+		"gameKey": "bs0017",
+		"img": "/cloud/bs0017.webp",
+		"category": ["3A", "Challenge", "Action", "Adventure"]
+	},
+	{
+		"name": "Poppy Playtime: Chapter 3",
+		"id": "kj0442",
+		"gameKey": "kj0442",
+		"img": "/cloud/kj0442.webp",
+		"category": ["Adventure", "Action", "RPG"]
+	},
+	{
+		"name": "SCUM",
+		"id": "kj0222",
+		"gameKey": "kj0222",
+		"img": "/cloud/kj0222.webp",
+		"category": ["Challenge", "Fighting", "RPG"]
+	},
+	{
+		"name": "Buckshot Roulette",
+		"id": "kj0426",
+		"gameKey": "kj0426",
+		"img": "/cloud/kj0426.webp",
+		"category": ["Strategy", "Challenge"]
+	},
+	{
+		"name": "Supermarket Simulator",
+		"id": "kp0203",
+		"gameKey": "kp0203",
+		"img": "/cloud/kp0203.webp",
+		"category": ["Strategy", "RPG"]
+	},
+	{
+		"name": "The Long Drive",
+		"id": "kj0202",
+		"gameKey": "kj0202",
+		"img": "/cloud/kj0202.webp",
+		"category": ["Easy", "Strategy", "Sports", "Challenge"]
+	},
+	{
+		"name": "GigaBash",
+		"id": "kj0237",
+		"gameKey": "kj0237",
+		"img": "/cloud/kj0237.webp",
+		"category": ["Action", "RPG", "Fighting"]
+	},
+	{
+		"name": "Zoonomaly",
+		"id": "kp0208",
+		"gameKey": "kp0208",
+		"img": "/cloud/kp0208.webp",
+		"category": ["Strategy", "Multiplayer", "Action"]
+	},
+	{
+		"name": "Hades II",
+		"id": "kj0499",
+		"gameKey": "kj0499",
+		"img": "/cloud/kj0499.webp",
+		"category": ["RPG", "Action"]
+	},
+	{
+		"name": "Brotato",
+		"id": "dg0380",
+		"gameKey": "dg0380",
+		"img": "/cloud/dg0380.webp",
+		"category": ["Easy"]
+	},
+	{
+		"name": "Wobbly Life",
+		"id": "kj0238",
+		"gameKey": "kj0238",
+		"img": "/cloud/kj0238.webp",
+		"category": ["Multiplayer", "Easy", "Action", "Adventure"]
+	},
+	{
+		"name": "Sniper：Ghost Warrior Contracts2",
+		"id": "kp0133",
+		"gameKey": "kp0133",
+		"img": "/cloud/kp0133.webp",
+		"category": ["3A", "Shooting"]
+	},
+	{
+		"name": "Halo: The Master Chief Collection",
+		"id": "kj0229",
+		"gameKey": "kj0229",
+		"img": "/cloud/kj0229.webp",
+		"category": ["Shooting", "Offline", "3A"]
+	},
+	{
+		"name": "Alan Wake 2",
+		"id": "kj0357",
+		"gameKey": "kj0357",
+		"img": "/cloud/kj0357.webp",
+		"category": ["Adventure", "3A"]
+	},
+	{
+		"name": "Neon Abyss",
+		"id": "dg0359",
+		"gameKey": "dg0359",
+		"img": "/cloud/dg0359.webp",
+		"category": ["Challenge", "Easy", "Action", "Adventure"]
+	},
+	{
+		"name": "Stick Fight: The Game",
+		"id": "kj0322",
+		"gameKey": "kj0322",
+		"img": "/cloud/kj0322.webp",
+		"category": ["Multiplayer", "Online", "Fighting", "Puzzle", "Action"]
+	},
+	{
+		"name": "Ratchet & Clank",
+		"id": "kj0287",
+		"gameKey": "kj0287",
+		"img": "/cloud/kj0287.webp",
+		"category": ["Adventure", "3A", "Action"]
+	},
+	{
+		"name": "The Last of Us™ Part I",
+		"id": "dg0315",
+		"gameKey": "dg0315",
+		"img": "/cloud/dg0315.webp",
+		"category": ["Adventure", "RPG", "Action", "3A"]
+	},
+	{
+		"name": "Builder Simulator",
+		"id": "kj0135",
+		"gameKey": "kj0135",
+		"img": "/cloud/kj0135.webp",
+		"category": ["Strategy"]
+	},
+	{
+		"name": "Minecraft: Legends",
+		"id": "kj0191",
+		"gameKey": "kj0191",
+		"img": "/cloud/kj0191.webp",
+		"category": ["Adventure", "RPG", "3A"]
+	},
+	{
+		"name": "Need for Speed: Payback",
+		"id": "kj0181",
+		"gameKey": "kj0181",
+		"img": "/cloud/kj0181.webp",
+		"category": ["Adventure", "Sports", "Racing", "3A"]
+	},
+	{
+		"name": "SpongeBob SquarePants: Battle for Bikini Bottom",
+		"id": "kj0161",
+		"gameKey": "kj0161",
+		"img": "/cloud/kj0161.webp",
+		"category": ["Online", "Multiplayer", "Adventure", "Action"]
+	},
+	{
+		"name": "Super Bunny Man",
+		"id": "kj0171",
+		"gameKey": "kj0171",
+		"img": "/cloud/kj0171.webp",
+		"category": ["Multiplayer", "Puzzle", "Online", "Easy", "Action"]
+	},
+	{
+		"name": "Hogwarts Legacy",
+		"id": "kj0166",
+		"gameKey": "kj0166",
+		"img": "/cloud/kj0166.webp",
+		"category": ["3A", "Adventure", "Offline"]
+	},
+	{
+		"name": "SpongeBob SquarePants: The Cosmic Shake",
+		"id": "kj0150",
+		"gameKey": "kj0150",
+		"img": "/cloud/kj0150.webp",
+		"category": ["RPG", "Adventure", "Action"]
+	},
+	{
+		"name": "Drift Racing Online",
+		"id": "kj0141",
+		"gameKey": "kj0141",
+		"img": "/cloud/kj0141.webp",
+		"category": ["Sports", "Offline", "Racing"]
+	},
+	{
+		"name": "Choo-Choo Charles",
+		"id": "dg0278",
+		"gameKey": "dg0278",
+		"img": "/cloud/dg0278.webp",
+		"category": ["Adventure", "Action"]
+	},
+	{
+		"name": "NBA 2K23",
+		"id": "kj0107",
+		"gameKey": "kj0107",
+		"img": "/cloud/kj0107.webp",
+		"category": ["Sports", "Offline", "Multiplayer"]
+	},
+	{
+		"name": "Ranch Simulator22",
+		"id": "kj0085",
+		"gameKey": "kj0085",
+		"img": "/cloud/kj0085.webp",
+		"category": ["Strategy"]
+	},
+	{
+		"name": "Marvel’s Spider-Man Remastered",
+		"id": "kj0089",
+		"gameKey": "kj0089",
+		"img": "/cloud/kj0089.webp",
+		"category": ["Adventure", "Action"]
+	},
+	{
+		"name": "Stray",
+		"id": "dg0183",
+		"gameKey": "dg0183",
+		"img": "/cloud/dg0183.webp",
+		"category": ["Adventure", "Action"]
+	},
+	{
+		"name": "Subnautica Zero",
+		"id": "kj0025",
+		"gameKey": "kj0025",
+		"img": "/cloud/kj0025.webp",
+		"category": ["Strategy", "Adventure"]
+	},
+	{
+		"name": "GhostWire: Tokyo",
+		"id": "kj0019",
+		"gameKey": "KJ0019",
+		"img": "/cloud/kj0019.webp",
+		"category": ["Shooting", "3A", "Challenge", "Adventure", "Action"]
+	},
+	{
+		"name": "THE KING OF FIGHTERS XV",
+		"id": "dg0174",
+		"gameKey": "dg0174",
+		"img": "/cloud/dg0174.webp",
+		"category": ["Fighting", "Multiplayer", "3A"]
+	},
+	{
+		"name": "Nintendo Star Brawl",
+		"id": "kj0332",
+		"gameKey": "kj0332",
+		"img": "/cloud/kj0332.webp",
+		"category": ["Multiplayer", "Offline", "Fighting", "3A"]
+	},
+	{
+		"name": "Elden Ring",
+		"id": "dg0170",
+		"gameKey": "dg0170",
+		"img": "/cloud/dg0170.webp",
+		"category": ["3A", "Adventure", "Challenge", "Action"]
+	},
+	{
+		"name": "LEGO The Incredibles",
+		"id": "dg0163",
+		"gameKey": "dg0163",
+		"img": "/cloud/dg0163.webp",
+		"category": ["Multiplayer", "RPG", "Action"]
+	},
+	{
+		"name": "Watch Dogs: Legion",
+		"id": "dg0159",
+		"gameKey": "dg0159",
+		"img": "/cloud/dg0159.webp",
+		"category": ["3A", "Adventure", "Challenge", "Action"]
+	},
+	{
+		"name": "God of War 4",
+		"id": "dg0154",
+		"gameKey": "dg0154",
+		"img": "/cloud/dg0154.webp",
+		"category": ["3A", "Challenge", "Adventure", "Action"]
+	},
+	{
+		"name": "Cooking Simulator",
+		"id": "dg0145",
+		"gameKey": "dg0145",
+		"img": "/cloud/dg0145.webp",
+		"category": ["Strategy"]
+	},
+	{
+		"name": "FIFA19",
+		"id": "dg0139",
+		"gameKey": "dg0139",
+		"img": "/cloud/dg0139.webp",
+		"category": ["Sports", "Multiplayer", "3A"]
+	},
+	{
+		"name": "Grand Theft Auto: Vice City",
+		"id": "dg0129",
+		"gameKey": "dg0129",
+		"img": "/cloud/dg0129.webp",
+		"category": ["3A", "Action", "Challenge", "RPG"]
+	},
+	{
+		"name": "Grand Theft Auto: San Andreas",
+		"id": "dg0128",
+		"gameKey": "dg0128",
+		"img": "/cloud/dg0128.webp",
+		"category": ["3A", "Challenge", "RPG", "Action"]
+	},
+	{
+		"name": "Grand Theft Auto III",
+		"id": "dg0127",
+		"gameKey": "dg0127",
+		"img": "/cloud/dg0127.webp",
+		"category": ["3A", "Action", "Challenge", "RPG"]
+	},
+	{
+		"name": "The Legend of Zelda: Breath of the Wild",
+		"id": "jy0408",
+		"gameKey": "jy0408",
+		"img": "/cloud/jy0408.webp",
+		"category": ["3A", "Action"]
+	},
+	{
+		"name": "ARK: Survival Evolved",
+		"id": "dg0109",
+		"gameKey": "dg0109",
+		"img": "/cloud/dg0109.webp",
+		"category": ["Adventure", "Offline", "RPG", "Action"]
+	},
+	{
+		"name": "Cities: Skylines",
+		"id": "kj0185",
+		"gameKey": "kj0185",
+		"img": "/cloud/kj0185.webp",
+		"category": ["Strategy", "3A"]
+	},
+	{
+		"name": "Arma 3",
+		"id": "dg0054",
+		"gameKey": "dg0054",
+		"img": "/cloud/dg0054.webp",
+		"category": ["Strategy", "3A"]
+	},
+	{
+		"name": "Assassin's Creed: Brotherhood",
+		"id": "dg0062",
+		"gameKey": "dg0062",
+		"img": "/cloud/dg0062.webp",
+		"category": ["Adventure", "Challenge", "RPG", "Action", "3A"]
+	},
+	{
+		"name": "Assassin's Creed: Revelations",
+		"id": "dg0063",
+		"gameKey": "dg0063",
+		"img": "/cloud/dg0063.webp",
+		"category": ["Challenge", "Adventure", "RPG", "3A"]
+	},
+	{
+		"name": "Assassin's Creed: Black Flag",
+		"id": "dg0064",
+		"gameKey": "dg0064",
+		"img": "/cloud/dg0064.webp",
+		"category": ["Adventure", "Challenge", "3A", "RPG", "Action"]
+	},
+	{
+		"name": "Assassin's Creed: Syndicate",
+		"id": "dg0065",
+		"gameKey": "dg0065",
+		"img": "/cloud/dg0065.webp",
+		"category": ["Adventure", "3A", "RPG"]
+	},
+	{
+		"name": "Football：PES 2021",
+		"id": "dg0024",
+		"gameKey": "dg0024",
+		"img": "/cloud/dg0024.webp",
+		"category": ["Sports", "Multiplayer", "Offline", "3A"]
+	},
+	{
+		"name": "Mount & Blade II: Bannerlord",
+		"id": "kj0190",
+		"gameKey": "kj0190",
+		"img": "/cloud/kj0190.webp",
+		"category": ["Strategy"]
+	},
+	{
+		"name": "Fling to Finish",
+		"id": "dg0022",
+		"gameKey": "dg0022",
+		"img": "/cloud/dg0022.webp",
+		"category": ["Multiplayer", "Puzzle", "Action", "Online"]
+	},
+	{
+		"name": "A Way Out",
+		"id": "dg0021",
+		"gameKey": "dg0021",
+		"img": "/cloud/dg0021.webp",
+		"category": ["Multiplayer", "Adventure", "Offline", "Online", "3A"]
+	},
+	{
+		"name": "Slime Rancher",
+		"id": "jy0559",
+		"gameKey": "jy0559",
+		"img": "/cloud/jy0559.webp",
+		"category": ["Strategy", "Easy", "RPG"]
+	},
+	{
+		"name": "Alba: A Wildlife Adventure",
+		"id": "jy0362",
+		"gameKey": "jy0362",
+		"img": "/cloud/jy0362.webp",
+		"category": ["Puzzle"]
+	},
+	{
+		"name": "Days Gone",
+		"id": "jy0487",
+		"gameKey": "jy0487",
+		"img": "/cloud/jy0487.webp",
+		"category": ["Adventure", "Challenge", "Action", "3A"]
+	},
+	{
+		"name": "Assassin’s Creed Odyssey: The Fate of Atlantis",
+		"id": "jy0238",
+		"gameKey": "jy0238",
+		"img": "/cloud/jy0238.webp",
+		"category": ["3A", "RPG"]
+	},
+	{
+		"name": "Euro Truck Simulator 2",
+		"id": "dg0020",
+		"gameKey": "dg0020",
+		"img": "/cloud/dg0020.webp",
+		"category": ["Strategy"]
+	},
+	{
+		"name": "Forza Horizon 4",
+		"id": "jy0541",
+		"gameKey": "jy0541",
+		"img": "/cloud/jy0541.webp",
+		"category": ["3A", "Sports", "Racing"]
+	},
+	{
+		"name": "Tokyo 2020 Olympics",
+		"id": "dg0017",
+		"gameKey": "dg0017",
+		"img": "/cloud/dg0017.webp",
+		"category": ["Sports", "Multiplayer", "Online"]
+	},
+	{
+		"name": "SUPERHOT: Mind Control Delete",
+		"id": "jy0482",
+		"gameKey": "jy0482",
+		"img": "/cloud/jy0482.webp",
+		"category": ["Challenge"]
+	},
+	{
+		"name": "My Friend Pedro",
+		"id": "jy0473",
+		"gameKey": "jy0473",
+		"img": "/cloud/jy0473.webp",
+		"category": ["Action"]
+	},
+	{
+		"name": "Doom Eternal",
+		"id": "jy0488",
+		"gameKey": "jy0488",
+		"img": "/cloud/jy0488.webp",
+		"category": ["Shooting", "3A"]
+	},
+	{
+		"name": "Party Hard2",
+		"id": "jy0470",
+		"gameKey": "jy0470",
+		"img": "/cloud/jy0470.webp",
+		"category": ["Adventure", "Strategy", "Multiplayer", "Online"]
+	},
+	{
+		"name": "The Amazing Spider-Man 2",
+		"id": "jy0186",
+		"gameKey": "jy0186",
+		"img": "/cloud/jy0186.webp",
+		"category": ["Adventure", "Action", "3A"]
+	},
+	{
+		"name": "Transformers: Devastation",
+		"id": "jy0435",
+		"gameKey": "jy0435",
+		"img": "/cloud/jy0435.webp",
+		"category": ["Fighting", "Action", "3A"]
+	},
+	{
+		"name": "Control",
+		"id": "jy0417",
+		"gameKey": "jy0417",
+		"img": "/cloud/jy0417.webp",
+		"category": ["Challenge", "Adventure", "Action", "3A"]
+	},
+	{
+		"name": "Halo: Reach",
+		"id": "jy0371",
+		"gameKey": "jy0371",
+		"img": "/cloud/jy0371.webp",
+		"category": ["Challenge", "3A"]
+	},
+	{
+		"name": "The Amazing Spider-Man",
+		"id": "jy0459",
+		"gameKey": "jy0459",
+		"img": "/cloud/jy0459.webp",
+		"category": ["Adventure", "Action"]
+	},
+	{
+		"name": "Fallout 4",
+		"id": "jy0310",
+		"gameKey": "jy0310",
+		"img": "/cloud/jy0310.webp",
+		"category": ["RPG", "3A"]
+	},
+	{
+		"name": "It Takes Two",
+		"id": "jy0440",
+		"gameKey": "jy0440",
+		"img": "/cloud/jy0440.webp",
+		"category": ["Adventure", "Online", "Multiplayer", "Offline", "3A"]
+	},
+	{
+		"name": "Minecraft:Dungeons",
+		"id": "jy0402",
+		"gameKey": "jy0402",
+		"img": "/cloud/jy0402.webp",
+		"category": ["Adventure", "Multiplayer", "Action", "Easy", "RPG", "3A"]
+	},
+	{
+		"name": "Call of Duty: WWII",
+		"id": "jy0361",
+		"gameKey": "jy0361",
+		"img": "/cloud/jy0361.webp",
+		"category": ["Shooting", "3A"]
+	},
+	{
+		"name": "Little Nightmares II",
+		"id": "jy0416",
+		"gameKey": "jy0416",
+		"img": "/cloud/jy0416.webp",
+		"category": ["Adventure", "Easy", "Action", "3A"]
+	},
+	{
+		"name": "Hand of Fate 2",
+		"id": "jy0172",
+		"gameKey": "jy0172",
+		"img": "/cloud/jy0172.webp",
+		"category": ["RPG"]
+	},
+	{
+		"name": "The Past Room",
+		"id": "jy0324",
+		"gameKey": "jy0324",
+		"img": "/cloud/jy0324.webp",
+		"category": ["Puzzle", "Adventure"]
+	},
+	{
+		"name": "Little Nightmares",
+		"id": "jy0325",
+		"gameKey": "jy0325",
+		"img": "/cloud/jy0325.webp",
+		"category": ["Adventure", "Action", "3A"]
+	},
+	{
+		"name": "Grand Theft Auto V",
+		"id": "jy0108",
+		"gameKey": "jy0108",
+		"img": "/cloud/jy0108.webp",
+		"category": ["Challenge", "3A", "RPG", "Action"]
+	},
+	{
+		"name": "Mafia: Definitive Edition",
+		"id": "jy0307",
+		"gameKey": "jy0307",
+		"img": "/cloud/jy0307.webp",
+		"category": ["3A", "Adventure", "RPG", "Action"]
+	},
+	{
+		"name": "ONE PIECE: PIRATE WARRIORS 4",
+		"id": "jy0183",
+		"gameKey": "jy0183",
+		"img": "/cloud/jy0183.webp",
+		"category": ["Fighting", "3A", "Multiplayer", "Action"]
+	},
+	{
+		"name": "Overcooked 2",
+		"id": "jy0281",
+		"gameKey": "jy0281",
+		"img": "/cloud/jy0281.webp",
+		"category": [
+			"Puzzle",
+			"Multiplayer",
+			"Offline",
+			"Online",
+			"Strategy",
+			"Easy"
+		]
+	},
+	{
+		"name": "Boomerang Fu",
+		"id": "jy0244",
+		"gameKey": "jy0244",
+		"img": "/cloud/jy0244.webp",
+		"category": ["Puzzle"]
+	},
+	{
+		"name": "Off-Road Heroes 4",
+		"id": "jy0112",
+		"gameKey": "jy0112",
+		"img": "/cloud/jy0112.webp",
+		"category": ["Racing"]
+	},
+	{
+		"name": "Far Cry Primal",
+		"id": "jy0154",
+		"gameKey": "jy0154",
+		"img": "/cloud/jy0154.webp",
+		"category": ["3A", "Adventure", "Shooting"]
+	},
+	{
+		"name": "Mirror's Edge Catalyst",
+		"id": "dg0090",
+		"gameKey": "dg0090",
+		"img": "/cloud/dg0090.webp",
+		"category": ["Adventure", "Challenge", "Action"]
+	},
+	{
+		"name": "Far Cry 3",
+		"id": "md0483",
+		"gameKey": "md0483",
+		"img": "/cloud/md0483.webp",
+		"category": ["Shooting"]
+	},
+	{
+		"name": "COD6 Modern Warfare",
+		"id": "md0176",
+		"gameKey": "md0176",
+		"img": "/cloud/md0176.webp",
+		"category": ["3A", "Shooting"]
+	},
+	{
+		"name": "Cyberpunk 2077",
+		"id": "jy0354",
+		"gameKey": "jy0354",
+		"img": "/cloud/jy0354.webp",
+		"category": ["3A", "Adventure", "Challenge", "RPG"]
+	},
+	{
+		"name": "Batman™: Arkham Origins",
+		"id": "jy0273",
+		"gameKey": "jy0273",
+		"img": "/cloud/jy0273.webp",
+		"category": ["3A", "RPG", "Action"]
+	},
+	{
+		"name": "Batman™: Arkham Knight",
+		"id": "jy0272",
+		"gameKey": "jy0272",
+		"img": "/cloud/jy0272.webp",
+		"category": ["3A", "RPG", "Action"]
+	},
+	{
+		"name": "Far Cry New Dawn",
+		"id": "jy0252",
+		"gameKey": "jy0252",
+		"img": "/cloud/jy0252.webp",
+		"category": ["3A", "Shooting", "Challenge"]
+	},
+	{
+		"name": "Tom Clancy's Ghost Recon® Wildlands",
+		"id": "jy0214",
+		"gameKey": "jy0214",
+		"img": "/cloud/jy0214.webp",
+		"category": ["3A", "Shooting", "RPG"]
+	},
+	{
+		"name": "Resident Evil: Revelations 2",
+		"id": "jy0235",
+		"gameKey": "jy0235",
+		"img": "/cloud/jy0235.webp",
+		"category": ["Adventure", "Action"]
+	},
+	{
+		"name": "Stardew Valley",
+		"id": "jy0229",
+		"gameKey": "jy0229",
+		"img": "/cloud/jy0229.webp",
+		"category": ["Strategy", "RPG", "Simulation"]
+	},
+	{
+		"name": "Sekiro: Shadows Die Twice",
+		"id": "jy0038",
+		"gameKey": "jy0038",
+		"img": "/cloud/jy0038.webp",
+		"category": ["3A", "Challenge", "RPG", "Adventure", "Action"]
+	},
+	{
+		"name": "Attack On Titan2",
+		"id": "jy0208",
+		"gameKey": "jy0208",
+		"img": "/cloud/jy0208.webp",
+		"category": ["3A", "Challenge", "Action"]
+	},
+	{
+		"name": "Curse of the Dead Gods",
+		"id": "jy0219",
+		"gameKey": "jy0219",
+		"img": "/cloud/jy0219.webp",
+		"category": ["Challenge", "Adventure", "Action"]
+	},
+	{
+		"name": "Bloodstained: Ritual of the Night",
+		"id": "jy0080",
+		"gameKey": "jy0080",
+		"img": "/cloud/jy0080.webp",
+		"category": ["RPG", "Action"]
+	},
+	{
+		"name": "Forager",
+		"id": "jy0196",
+		"gameKey": "jy0196",
+		"img": "/cloud/jy0196.webp",
+		"category": ["Puzzle", "Adventure", "Strategy"]
+	},
+	{
+		"name": "Resident Evil 7: Biohazard",
+		"id": "jy0095",
+		"gameKey": "jy0095",
+		"img": "/cloud/jy0095.webp",
+		"category": ["3A", "Challenge"]
+	},
+	{
+		"name": "Titanfall 2",
+		"id": "jy0185",
+		"gameKey": "jy0185",
+		"img": "/cloud/jy0185.webp",
+		"category": ["3A", "Shooting"]
+	},
+	{
+		"name": "Watch Dogs 2",
+		"id": "jy0147",
+		"gameKey": "jy0147",
+		"img": "/cloud/jy0147.webp",
+		"category": ["3A", "Adventure", "Action"]
+	},
+	{
+		"name": "Cuphead",
+		"id": "jy0146",
+		"gameKey": "jy0146",
+		"img": "/cloud/jy0146.webp",
+		"category": ["Challenge", "Multiplayer", "Online", "Action", "Adventure"]
+	},
+	{
+		"name": "What Remains of Edith Finch",
+		"id": "jy0157",
+		"gameKey": "jy0157",
+		"img": "/cloud/jy0157.webp",
+		"category": ["Adventure"]
+	},
+	{
+		"name": "Untitled Goose Game",
+		"id": "jy0124",
+		"gameKey": "jy0124",
+		"img": "/cloud/jy0124.webp",
+		"category": ["Strategy", "Puzzle", "Multiplayer", "Online", "Easy"]
+	},
+	{
+		"name": "Rise of the Tomb Raider",
+		"id": "jy0121",
+		"gameKey": "jy0121",
+		"img": "/cloud/jy0121.webp",
+		"category": ["Adventure", "3A", "RPG", "Action"]
+	},
+	{
+		"name": "Katana ZERO",
+		"id": "jy0120",
+		"gameKey": "jy0120",
+		"img": "/cloud/jy0120.webp",
+		"category": ["Challenge"]
+	},
+	{
+		"name": "Wizard of Legend",
+		"id": "jy0122",
+		"gameKey": "jy0122",
+		"img": "/cloud/jy0122.webp",
+		"category": ["Challenge", "Multiplayer", "Action"]
+	},
+	{
+		"name": "One Piece: Burning Blood",
+		"id": "jy0059",
+		"gameKey": "jy0059",
+		"img": "/cloud/jy0059.webp",
+		"category": ["Fighting", "Offline"]
+	},
+	{
+		"name": "Ori and the Will of the Wisps",
+		"id": "jy0126",
+		"gameKey": "jy0126",
+		"img": "/cloud/jy0126.webp",
+		"category": ["Challenge", "Action"]
+	},
+	{
+		"name": "Doraemon: Story of Seasons",
+		"id": "jy0118",
+		"gameKey": "jy0118",
+		"img": "/cloud/jy0118.webp",
+		"category": ["Strategy"]
+	},
+	{
+		"name": "Hades",
+		"id": "jy0123",
+		"gameKey": "jy0123",
+		"img": "/cloud/jy0123.webp",
+		"category": ["Challenge", "Easy", "Action"]
+	},
+	{
+		"name": "Ace Combat 7: Skies Unknown",
+		"id": "jy0109",
+		"gameKey": "jy0109",
+		"img": "/cloud/jy0109.webp",
+		"category": ["3A", "Strategy", "Shooting", "Sports"]
+	},
+	{
+		"name": "Witchers 3",
+		"id": "jy0091",
+		"gameKey": "jy0091",
+		"img": "/cloud/jy0091.webp",
+		"category": ["3A", "RPG", "Action"]
+	},
+	{
+		"name": "Terminator: Resistance",
+		"id": "jy0105",
+		"gameKey": "jy0105",
+		"img": "/cloud/jy0105.webp",
+		"category": ["Shooting", "3A"]
+	},
+	{
+		"name": "NieR:Automata™",
+		"id": "jy0103",
+		"gameKey": "jy0103",
+		"img": "/cloud/jy0103.webp",
+		"category": ["Challenge", "Fighting", "RPG", "Action", "3A"]
+	},
+	{
+		"name": "Ori and the Blind Forest",
+		"id": "jy0094",
+		"gameKey": "jy0094",
+		"img": "/cloud/jy0094.webp",
+		"category": ["Challenge", "Action", "3A"]
+	},
+	{
+		"name": "Dragon Ball Z: Kakarot",
+		"id": "jy0084",
+		"gameKey": "jy0084",
+		"img": "/cloud/jy0084.webp",
+		"category": ["3A", "Fighting", "Action", "RPG"]
+	},
+	{
+		"name": "For The King",
+		"id": "jy0075",
+		"gameKey": "jy0075",
+		"img": "/cloud/jy0075.webp",
+		"category": ["Strategy", "Multiplayer", "RPG"]
+	},
+	{
+		"name": "Assassin’s Creed: Odyssey",
+		"id": "jy0046",
+		"gameKey": "jy0046",
+		"img": "/cloud/jy0046.webp",
+		"category": ["3A", "RPG"]
+	},
+	{
+		"name": "Resident Evil 2: Remake",
+		"id": "jy0040",
+		"gameKey": "jy0040",
+		"img": "/cloud/jy0040.webp",
+		"category": ["3A", "Action", "Adventure"]
+	},
+	{
+		"name": "Devil May Cry 5",
+		"id": "jy0039",
+		"gameKey": "jy0039",
+		"img": "/cloud/jy0039.webp",
+		"category": ["3A", "Challenge", "Adventure"]
+	},
+	{
+		"name": "FINAL FANTASY VII REMAKE INTERGRADE",
+		"id": "dg0158",
+		"gameKey": "dg0158",
+		"img": "/cloud/dg0158.webp",
+		"category": ["RPG", "3A", "Action"]
+	},
+	{
+		"name": "How to Train Your Dragon: Dawn of New Riders",
+		"id": "jy0015",
+		"gameKey": "jy0015",
+		"img": "/cloud/jy0015.webp",
+		"category": ["Challenge", "Adventure", "Action"]
+	},
+	{
+		"name": "American Fugitive",
+		"id": "jy0012",
+		"gameKey": "jy0012",
+		"img": "/cloud/jy0012.webp",
+		"category": ["Adventure", "Action"]
+	},
+	{
+		"name": "Baldur's Gate 3",
+		"id": "kj0283",
+		"gameKey": "kj0283",
+		"img": "/cloud/kj0283.webp",
+		"category": ["Challenge", "RPG", "Strategy", "Adventure"]
+	},
+	{
+		"name": "Devil May Cry 4",
+		"id": "jy0008",
+		"gameKey": "jy0008",
+		"img": "/cloud/jy0008.webp",
+		"category": ["3A", "Adventure", "Action", "Challenge"]
+	},
+	{
+		"name": "Dead Cells",
+		"id": "jy0013",
+		"gameKey": "jy0013",
+		"img": "/cloud/jy0013.webp",
+		"category": ["Challenge", "Easy", "Action", "Adventure"]
+	},
+	{
+		"name": "PES 2017",
+		"id": "jy0017",
+		"gameKey": "jy0017",
+		"img": "/cloud/jy0017.webp",
+		"category": ["Sports", "3A", "Multiplayer"]
+	},
+	{
+		"name": "Final Fantasy XIII",
+		"id": "jy0005",
+		"gameKey": "jy0005",
+		"img": "/cloud/jy0005.webp",
+		"category": ["3A", "RPG"]
+	},
+	{
+		"name": "Transformers: Rise of the Dark Spark",
+		"id": "jy0018",
+		"gameKey": "jy0018",
+		"img": "/cloud/jy0018.webp",
+		"category": ["Shooting", "Action"]
+	},
+	{
+		"name": "Hollow Knight",
+		"id": "jy0011",
+		"gameKey": "jy0011",
+		"img": "/cloud/jy0011.webp",
+		"category": ["Challenge", "Easy", "Action"]
+	},
+	{
+		"name": "DRAGON BALL: Sparking! ZERO",
+		"id": "bs0078",
+		"gameKey": "bs0078",
+		"img": "/cloud/bs0078.webp",
+		"category": ["Action", "Fighting", "Adventure"]
+	},
+	{
+		"name": "Black Myth: Wukong",
+		"id": "bs0096",
+		"gameKey": "bs0096",
+		"img": "/cloud/bs0096.webp",
+		"category": ["Action", "RPG", "3A"]
+	},
+	{
+		"name": "Red Dead Redemption",
+		"id": "bs0095",
+		"gameKey": "bs0095",
+		"img": "/cloud/bs0095.webp",
+		"category": ["Action", "Adventure", "3A"]
+	},
+	{
+		"name": "PRAGMATA",
+		"id": "bs0094",
+		"gameKey": "bs0094",
+		"img": "/cloud/bs0094.webp",
+		"category": ["Action", "Shooting", "Adventure"]
+	},
+	{
+		"name": "Battlefield 6",
+		"id": "bs0093",
+		"gameKey": "bs0093",
+		"img": "/cloud/bs0093.webp",
+		"category": ["Shooting", "Action"]
+	},
+	{
+		"name": "Mafia: The Old Country",
+		"id": "bs0092",
+		"gameKey": "bs0092",
+		"img": "/cloud/bs0092.webp",
+		"category": ["Shooting", "Adventure", "Action"]
+	},
+	{
+		"name": "Detroit: Become Human",
+		"id": "bs0087",
+		"gameKey": "bs0087",
+		"img": "/cloud/bs0087.webp",
+		"category": ["Action", "RPG"]
+	},
+	{
+		"name": "UBOAT",
+		"id": "bs0086",
+		"gameKey": "bs0086",
+		"img": "/cloud/bs0086.webp",
+		"category": ["Simulation", "Challenge", "Indie"]
+	},
+	{
+		"name": "Kristala",
+		"id": "bs0085",
+		"gameKey": "bs0085",
+		"img": "/cloud/bs0085.webp",
+		"category": ["Action", "RPG", "Adventure"]
+	},
+	{
+		"name": "INDUSTRIA 2",
+		"id": "bs0083",
+		"gameKey": "bs0083",
+		"img": "/cloud/bs0083.webp",
+		"category": ["Action", "Indie", "Adventure"]
+	},
+	{
+		"name": "Far Cry 5",
+		"id": "bs0082",
+		"gameKey": "bs0082",
+		"img": "/cloud/bs0082.webp",
+		"category": ["Action", "Adventure", "Shooting"]
+	},
+	{
+		"name": "Invincible VS",
+		"id": "bs0077",
+		"gameKey": "bs0077",
+		"img": "/cloud/bs0077.webp",
+		"category": ["Action", "Adventure", "Arcade"]
+	},
+	{
+		"name": "Of Ash and Steel",
+		"id": "bs0076",
+		"gameKey": "bs0076",
+		"img": "/cloud/bs0076.webp",
+		"category": ["Action", "RPG", "Adventure"]
+	},
+	{
+		"name": "I Sell Lemonade",
+		"id": "bs0075",
+		"gameKey": "bs0075",
+		"img": "/cloud/bs0075.webp",
+		"category": ["Simulation", "Casual", "Adventure"]
+	},
+	{
+		"name": "Commandos: Origins",
+		"id": "bs0074",
+		"gameKey": "bs0074",
+		"img": "/cloud/bs0074.webp",
+		"category": ["Action", "Adventure"]
+	},
+	{
+		"name": "Maid of Sker",
+		"id": "bs0070",
+		"gameKey": "bs0070",
+		"img": "/cloud/bs0070.webp",
+		"category": ["Adventure", "Action"]
+	},
+	{
+		"name": "Transformers: Battlegrounds",
+		"id": "bs0069",
+		"gameKey": "bs0069",
+		"img": "/cloud/bs0069.webp",
+		"category": ["Adventure", "Action", "RPG"]
+	},
+	{
+		"name": "Persona 5 Strikers",
+		"id": "bs0067",
+		"gameKey": "bs0067",
+		"img": "/cloud/bs0067.webp",
+		"category": ["RPG", "Action"]
+	},
+	{
+		"name": "Oddsparks: An Automation Adventure",
+		"id": "bs0064",
+		"gameKey": "bs0064",
+		"img": "/cloud/bs0064.webp",
+		"category": ["Easy", "Strategy", "Casual"]
+	},
+	{
+		"name": "Burkina Faso: Radical Insurgency",
+		"id": "bs0063",
+		"gameKey": "bs0063",
+		"img": "/cloud/bs0063.webp",
+		"category": ["Action", "Shooting", "Indie"]
+	},
+	{
+		"name": "World War Z - Aftermath",
+		"id": "bs0062",
+		"gameKey": "bs0062",
+		"img": "/cloud/bs0062.webp",
+		"category": ["Shooting", "Adventure"]
+	},
+	{
+		"name": "GOD FORSAKEN",
+		"id": "bs0061",
+		"gameKey": "bs0061",
+		"img": "/cloud/bs0061.webp",
+		"category": ["Action", "RPG"]
+	},
+	{
+		"name": "Gym Manager",
+		"id": "bs0060",
+		"gameKey": "bs0060",
+		"img": "/cloud/bs0060.webp",
+		"category": ["Simulation", "Casual", "Easy"]
+	},
+	{
+		"name": "FEROCIOUS",
+		"id": "bs0059",
+		"gameKey": "bs0059",
+		"img": "/cloud/bs0059.webp",
+		"category": ["Action", "Shooting", "RPG"]
+	},
+	{
+		"name": "Cavalry Girls",
+		"id": "bs0058",
+		"gameKey": "bs0058",
+		"img": "/cloud/bs0058.webp",
+		"category": ["RPG", "Action", "Easy"]
+	},
+	{
+		"name": "Quarantine Zone - The Last Check",
+		"id": "bs0057",
+		"gameKey": "bs0057",
+		"img": "/cloud/bs0057.webp",
+		"category": ["Simulation", "RPG", "Challenge"]
+	},
+	{
+		"name": "Diablo II - Resurrected",
+		"id": "bs0056",
+		"gameKey": "bs0056",
+		"img": "/cloud/bs0056.webp",
+		"category": ["RPG", "Action", "Adventure"]
+	},
+	{
+		"name": "Resident Evil Requiem",
+		"id": "bs0055",
+		"gameKey": "bs0055",
+		"img": "/cloud/bs0055.webp",
+		"category": ["RPG", "Action", "Adventure", "3A"]
+	},
+	{
+		"name": "Forza Horizon 6",
+		"id": "bs0054",
+		"gameKey": "bs0054",
+		"img": "/cloud/bs0054.webp",
+		"category": ["Racing", "Sports", "3A"]
+	},
+	{
+		"name": "God of War",
+		"id": "bs0053",
+		"gameKey": "bs0053",
+		"img": "/cloud/bs0053.webp",
+		"category": ["Action", "Adventure", "RPG"]
+	},
+	{
+		"name": "I Am Jesus Christ",
+		"id": "bs0052",
+		"gameKey": "bs0052",
+		"img": "/cloud/bs0052.webp",
+		"category": ["Simulation", "Adventure", "Indie"]
+	},
+	{
+		"name": "The Spirit of the Samurai",
+		"id": "bs0051",
+		"gameKey": "bs0051",
+		"img": "/cloud/bs0051.webp",
+		"category": ["Action", "Adventure", "RPG"]
+	},
+	{
+		"name": "Wicked Seed",
+		"id": "bs0050",
+		"gameKey": "bs0050",
+		"img": "/cloud/bs0050.webp",
+		"category": ["Action", "RPG", "Puzzle"]
+	},
+	{
+		"name": "Taboo Trial",
+		"id": "bs0049",
+		"gameKey": "bs0049",
+		"img": "/cloud/bs0049.webp",
+		"category": ["RPG", "Indie"]
+	},
+	{
+		"name": "WWE 2K25",
+		"id": "kj0599",
+		"gameKey": "kj0599",
+		"img": "/cloud/kj0599.webp",
+		"category": ["Simulation", "Sports", "3A"]
+	},
+	{
+		"name": "The Last of Us™ Part II",
+		"id": "kj0630",
+		"gameKey": "kj0630",
+		"img": "/cloud/kj0630.webp",
+		"category": ["RPG", "Racing", "Adventure", "3A"]
+	},
+	{
+		"name": "Ghost of Tsushima",
+		"id": "kj0516",
+		"gameKey": "kj0516",
+		"img": "/cloud/kj0516.webp",
+		"category": ["RPG", "Racing", "Adventure", "3A"]
+	},
+	{
+		"name": "FIFA23",
+		"id": "kj0328",
+		"gameKey": "kj0328",
+		"img": "/cloud/kj0328.webp",
+		"category": ["Sports", "RPG", "Action", "3A"]
+	},
+	{
+		"name": "WWE 2K24",
+		"id": "kj0458",
+		"gameKey": "kj0458",
+		"img": "/cloud/kj0458.webp",
+		"category": ["Sports", "Action", "Easy", "Fighting", "3A"]
+	},
+	{
+		"name": "Tekken8",
+		"id": "kj0440",
+		"gameKey": "kj0440",
+		"img": "/cloud/kj0440.webp",
+		"category": ["Fighting", "Multiplayer", "Action", "Offline", "3A"]
+	},
+	{
+		"name": "Resident Evil 4",
+		"id": "kj0213",
+		"gameKey": "kj0213",
+		"img": "/cloud/kj0213.webp",
+		"category": ["Adventure", "Action"]
+	},
+	{
+		"name": "Marvel’s Spider-Man: Miles Morales",
+		"id": "kj0125",
+		"gameKey": "kj0125",
+		"img": "/cloud/kj0125.webp",
+		"category": ["3A", "Adventure", "Action"]
+	},
+	{
+		"name": "Forza Horizon 5",
+		"id": "kj0214",
+		"gameKey": "kj0214",
+		"img": "/cloud/kj0214.webp",
+		"category": ["Racing"]
+	},
+	{
+		"name": "Pokémon Legends: Arceus",
+		"id": "kj0032",
+		"gameKey": "kj0032",
+		"img": "/cloud/kj0032.webp",
+		"category": ["Adventure", "RPG"]
+	},
+	{
+		"name": "Hitman 3",
+		"id": "dg0168",
+		"gameKey": "dg0168",
+		"img": "/cloud/dg0168.webp",
+		"category": ["Adventure", "3A", "Action"]
+	},
+	{
+		"name": "Red Dead Redemption 2",
+		"id": "jy0333",
+		"gameKey": "jy0333",
+		"img": "/cloud/jy0333.webp",
+		"category": ["3A", "Adventure", "RPG", "Shooting"]
+	},
+	{
+		"name": "GTA V MOD version",
+		"id": "jy0532",
+		"gameKey": "jy0532",
+		"img": "/cloud/jy0532.webp",
+		"category": ["Challenge", "Adventure", "3A"]
+	},
+	{
+		"name": "Resident Evil Village",
+		"id": "kp0175",
+		"gameKey": "kp0175",
+		"img": "/cloud/kp0175.webp",
+		"category": ["Challenge", "3A", "Action"]
+	},
+	{
+		"name": "Naruto Shippuden: Ultimate Ninja Storm 4",
+		"id": "jy0009",
+		"gameKey": "jy0009",
+		"img": "/cloud/jy0009.webp",
+		"category": ["Multiplayer", "3A", "Fighting"]
+	},
+	{
+		"name": "PEAK",
+		"id": "peak",
+		"path": "/webgl/peak/",
+		"img": "/peak.webp",
+		"category": ["Adventure", "Webport"]
+	},
+	{
+		"name": "Clustertruck",
+		"id": "clustertruck",
+		"path": "/webgl/clustertruck/",
+		"img": "/clustertruck.webp",
+		"category": ["Action", "Webport"]
+	},
+	{
+		"name": "MiSide",
+		"id": "miside",
+		"path": "/webgl/miside/",
+		"img": "/miside.webp",
+		"category": ["Horror", "Adventure", "Webport"]
+	},
+	{
+		"name": "WorldBox",
+		"id": "worldbox",
+		"path": "/webgl/worldbox/",
+		"img": "/worldbox.webp",
+		"category": ["Simulation", "Sandbox", "Webport"]
+	},
+	{
+		"name": "Toby Web",
+		"id": "tw",
+		"path": "/html/tobyweb/",
+		"img": "/tw.webp",
+		"category": ["Indie", "Adventure", "Webport"]
 	}
 ]
