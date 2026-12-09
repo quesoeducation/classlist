@@ -1,4 +1,4 @@
-importScripts('cdn-fallback.js', 'port-epoxy.js', 'port-wisp.js');
+importScripts('cdn-fallback.js', 'game-load.js', 'port-epoxy.js', 'port-wisp.js');
 
 const CFG = JSON.parse(new URL(location.href).searchParams.get('c') || '{}');
 const SCOPE = self.registration.scope;
@@ -126,15 +126,15 @@ self.addEventListener('fetch', (event) => {
     }
     const urls = cdnFallbackUrls(request);
     if (urls.length) {
-      event.respondWith(fetchWithCdnFallback(request, urls));
+      event.respondWith(fetchWithCdnFallback(request, urls).then(counted));
       return;
     }
     const mirrors = githubRawMirrors(request);
     if (mirrors.length) {
-      event.respondWith(fetchGithubRaw(request, mirrors));
+      event.respondWith(fetchGithubRaw(request, mirrors).then(counted));
       return;
     }
-    if ((request.method === 'GET' || request.method === 'HEAD') && /^https?:$/.test(url.protocol)) event.respondWith(fetch(request));
+    if ((request.method === 'GET' || request.method === 'HEAD') && /^https?:$/.test(url.protocol)) event.respondWith(fetch(request).then(counted));
     return;
   }
   if (request.method !== 'GET' && request.method !== 'HEAD') return;
@@ -205,6 +205,51 @@ function upstream(url, method, range) {
 }
 
 const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const GAME_ID = gameIdOfUrl(SCOPE) || CFG.id;
+const counted = (response) => countGameResponse(GAME_ID, response);
+
+let splitP = null;
+function splitMap() {
+  if (!splitP) {
+    splitP = upstream(CFG.base + 'split.json', 'GET', null)
+      .then((response) => (response.ok ? response.json() : {}))
+      .catch(() => ({}));
+  }
+  return splitP;
+}
+
+function joined(url, split) {
+  let index = 0;
+  let reader = null;
+  const body = new ReadableStream({
+    async pull(controller) {
+      for (;;) {
+        if (!reader) {
+          if (index >= split.parts) {
+            controller.close();
+            return;
+          }
+          const part = await upstream(url + '.' + String(index++).padStart(3, '0'), 'GET', null);
+          if (!part.ok || !part.body) {
+            controller.error(new Error('part ' + (index - 1) + ': ' + part.status));
+            return;
+          }
+          reader = part.body.getReader();
+        }
+        const chunk = await reader.read();
+        if (chunk.done) {
+          reader = null;
+          continue;
+        }
+        controller.enqueue(chunk.value);
+        return;
+      }
+    },
+  });
+  const headers = { 'Content-Type': url.endsWith('.wasm') ? 'application/wasm' : 'application/octet-stream' };
+  if (split.size) headers['Content-Length'] = String(split.size);
+  return new Response(body, { status: 200, headers });
+}
 
 async function serve(request, rel) {
   const url = (CFG.overrides && CFG.overrides[rel]) || CFG.base + rel.split('/').map(encodeURIComponent).join('/');
@@ -226,7 +271,7 @@ async function serve(request, rel) {
   let whole = null;
   for (let attempt = 0; attempt < 5; attempt++) {
     try {
-      response = await upstream(url, method, range);
+      response = countGameResponse(GAME_ID, await upstream(url, method, range));
       length = Number(response.headers.get('Content-Length')) || 0;
       if (!response.ok) {
         if (response.status === 404 || attempt === 4) break;
@@ -243,6 +288,10 @@ async function serve(request, rel) {
     }
   }
   if (!response) return new Response('Could not load ' + rel, { status: 502 });
+  if (response.status === 404 && method === 'GET' && !range) {
+    const split = (await splitMap())[rel];
+    if (split && split.parts > 0) return finish(countGameResponse(GAME_ID, joined(url, split)), rel);
+  }
   if (whole) {
     const headers = new Headers(response.headers);
     headers.set('Content-Length', String(whole.byteLength));
@@ -266,9 +315,8 @@ function wants(request, rel, response) {
 }
 
 function isolation(headers) {
-  if (!CFG.isolate) return;
-  headers.set('Cross-Origin-Embedder-Policy', CFG.isolate === 'credentialless' ? 'credentialless' : 'require-corp');
-  headers.set('Cross-Origin-Opener-Policy', 'same-origin');
+  headers.set('Cross-Origin-Embedder-Policy', CFG.isolate && CFG.isolate !== 'credentialless' ? 'require-corp' : 'credentialless');
+  if (CFG.isolate) headers.set('Cross-Origin-Opener-Policy', 'same-origin');
 }
 
 function typeOf(rel, response) {
