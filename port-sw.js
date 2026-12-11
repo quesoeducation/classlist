@@ -113,6 +113,9 @@ self.fetch = async (input, init) => {
   }
 };
 
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'build-version' && event.ports[0]) event.ports[0].postMessage(CFG.build);
+});
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', (event) => {
@@ -218,6 +221,82 @@ function splitMap() {
   return splitP;
 }
 
+function numbered(url, count) {
+  let index = 1;
+  const body = new ReadableStream({
+    async pull(controller) {
+      if (index > count) {
+        controller.close();
+        return;
+      }
+      for (let attempt = 0; ; attempt++) {
+        try {
+          const part = await upstream(url + '.part' + index, 'GET', null);
+          if (!part.ok) throw new Error('part ' + index + ': ' + part.status);
+          controller.enqueue(new Uint8Array(await part.arrayBuffer()));
+          index++;
+          return;
+        } catch (error) {
+          if (attempt === 4) {
+            controller.error(error);
+            return;
+          }
+          await pause(500 * (attempt + 1));
+        }
+      }
+    },
+  });
+  return new Response(body, { status: 200, headers: { 'Content-Type': 'application/octet-stream' } });
+}
+
+function assetStream(name, asset) {
+  let index = 0;
+  let loaded = 0;
+  const notify = async (data) => {
+    for (const client of await self.clients.matchAll()) client.postMessage(data);
+  };
+  const body = new ReadableStream({
+    async pull(controller) {
+      if (index === asset.parts.length) {
+        controller.close();
+        return;
+      }
+      const part = asset.parts[index++];
+      for (let attempt = 0; ; attempt++) {
+        try {
+          const response = await upstream(CFG.base + part.url.split('/').map(encodeURIComponent).join('/'), 'GET', null);
+          if (!response.ok) throw new Error('Download failed (' + response.status + '): ' + part.url);
+          const bytes = new Uint8Array(await response.arrayBuffer());
+          if (bytes.byteLength !== part.size) throw new Error('Size mismatch: ' + part.url);
+          loaded += bytes.byteLength;
+          controller.enqueue(bytes);
+          await notify({ type: 'asset-progress', name, loaded, total: asset.size });
+          return;
+        } catch (error) {
+          if (attempt === 3) {
+            await notify({ type: 'asset-error', message: error.message });
+            controller.error(error);
+            return;
+          }
+          await pause(500 * (attempt + 1));
+        }
+      }
+    },
+  });
+  return new Response(body, { status: 200, headers: { 'Content-Type': 'application/octet-stream', 'Content-Length': String(asset.size) } });
+}
+
+async function gzpatched(rel, url) {
+  const response = await upstream(url, 'GET', null);
+  if (!response.ok || !response.body) return new Response('Could not load ' + rel, { status: 502 });
+  let text = await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).text();
+  for (const patch of CFG.gzpatch[rel]) text = text.split(patch.find).join(patch.replace);
+  const bytes = new TextEncoder().encode(text);
+  const headers = new Headers({ 'Content-Type': 'text/javascript', 'Content-Length': String(bytes.byteLength) });
+  isolation(headers);
+  return new Response(bytes, { status: 200, headers });
+}
+
 function joined(url, split) {
   let index = 0;
   let reader = null;
@@ -255,6 +334,11 @@ async function serve(request, rel) {
   const url = (CFG.overrides && CFG.overrides[rel]) || CFG.base + rel.split('/').map(encodeURIComponent).join('/');
   const range = request.headers.get('Range');
   const method = request.method;
+  if (method === 'GET' && !range) {
+    if (CFG.parts && CFG.parts[rel]) return finish(countGameResponse(GAME_ID, numbered(url, CFG.parts[rel])), rel);
+    if (CFG.assets && CFG.assets[rel]) return finish(countGameResponse(GAME_ID, assetStream(rel, CFG.assets[rel])), rel);
+    if (CFG.gzpatch && CFG.gzpatch[rel]) return gzpatched(rel, url);
+  }
   const cacheable = method === 'GET' && !range;
   let cache = null;
   if (!LOCAL) {
@@ -288,6 +372,15 @@ async function serve(request, rel) {
     }
   }
   if (!response) return new Response('Could not load ' + rel, { status: 502 });
+  if (CFG.lfs && whole && whole.byteLength < 200 && new TextDecoder().decode(whole).startsWith('version https://git-lfs')) {
+    try {
+      response = countGameResponse(GAME_ID, await upstream(CFG.lfs + rel.split('/').map(encodeURIComponent).join('/'), method, range));
+      length = Number(response.headers.get('Content-Length')) || 0;
+      whole = null;
+    } catch {
+      return new Response('Could not load ' + rel, { status: 502 });
+    }
+  }
   if (response.status === 404 && method === 'GET' && !range) {
     const split = (await splitMap())[rel];
     if (split && split.parts > 0) return finish(countGameResponse(GAME_ID, joined(url, split)), rel);
